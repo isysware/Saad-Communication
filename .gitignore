@@ -1,0 +1,85 @@
+# ==============================================================================
+# Git Ignore Configuration - Saad Communication Management System
+# CRITICAL: Strict protection of Database Credentials, Secrets, and Build Artifacts
+# ==============================================================================
+
+# Dependencies
+node_modules/
+*/node_modules/
+**/node_modules/
+
+# Environment Variables & Secrets (CRITICAL: ZERO SENSITIVE DATA EXPOSURE)
+.env
+.env*
+.env.local
+.env.cpanel
+.env.production
+.env.development
+.env.test
+*.env
+*.env.*
+!.env.example
+!*/.env.example
+!**/.env.example
+
+# Database Credentials, Dumps & Backups
+*.dump
+*.sql.gz
+*.backup
+*.bak
+
+# Authentication, Baileys & Session Tokens
+whatsapp_auth_session/
+*/whatsapp_auth_session/
+**/whatsapp_auth_session/
+.whatsapp_session/
+*/.whatsapp_session/
+**/whatsapp_auth_session/creds.json
+creds.json
+*.pem
+*.key
+*.cert
+*.crt
+
+# Next.js & Frontend Build Artifacts
+.next/
+*/.next/
+**/.next/
+.next-dev/
+*/.next-dev/
+out/
+*/out/
+**/out/
+build/
+*/build/
+dist/
+*/dist/
+
+# Compressed Packages & Deployment Zips
+*.zip
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+artifacts/
+*/artifacts/
+
+# Logs, Runtime & Debugging
+logs/
+*/logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS & IDE Files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+scratch/
+*/scratch/

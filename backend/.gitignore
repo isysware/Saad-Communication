@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Environment Variables & Secrets
+.env
+.env*
+.env.local
+.env.cpanel
+.env.production
+.env.development
+.env.test
+*.env
+*.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Auth & Sessions
+whatsapp_auth_session/
+.whatsapp_session/
+creds.json
+scratch/
+
+# Database dumps
+*.dump
+*.sql.gz
+*.backup
+*.bak
+
+# Editor & OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
