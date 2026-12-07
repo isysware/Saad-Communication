@@ -869,8 +869,8 @@ class InvoiceService {
           name: `${shopProduct.brand} ${shopProduct.model || ''}`.trim(),
           description: `Given to Customer: ${shopProduct.brand} ${shopProduct.model}`,
           quantity: 1,
-          unitPrice: shopProductSalePrice,
-          lineTotal: shopProductSalePrice
+          unitPrice: sVal,
+          lineTotal: sVal
         },
         {
           itemType: 'product',
@@ -880,8 +880,8 @@ class InvoiceService {
           name: `${recResult.product.brand} ${recResult.product.model || ''}`.trim(),
           description: `Taken in Exchange: ${recResult.product.brand} ${recResult.product.model}`,
           quantity: 1,
-          unitPrice: -receivedProductValue,
-          lineTotal: -receivedProductValue
+          unitPrice: -cVal,
+          lineTotal: -cVal
         }
       ];
 

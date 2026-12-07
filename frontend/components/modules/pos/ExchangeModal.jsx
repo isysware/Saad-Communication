@@ -214,7 +214,7 @@ export default function ExchangeModal({
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-    if (!customerName.trim() || !outProductId || !inProductData.brand.trim() || !inProductData.model.trim()) {
+    if (!customerName.trim() || !outProductId || !inProductData.brand.trim()) {
       toast('Please select the outgoing product and enter the customer return product details', 'error');
       return;
     }
