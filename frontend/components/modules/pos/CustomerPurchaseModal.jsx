@@ -167,7 +167,10 @@ export default function CustomerPurchaseModal({
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-    if (!customerName.trim() || !productData.brand.trim() || totalCost <= 0) {
+    const hasProductIdentity = Boolean(
+      productData.brand?.trim() || productData.model?.trim() || productData.others?.trim()
+    );
+    if (!customerName.trim() || !hasProductIdentity || totalCost <= 0) {
       toast('Please fill all required customer and product fields', 'error');
       return;
     }
